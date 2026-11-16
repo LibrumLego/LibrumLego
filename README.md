@@ -75,7 +75,6 @@
 
 | Project | What it demonstrates |
 | :--- | :--- |
-
 | [AI News Insight](https://github.com/LibrumLego/ai-news-summarizer) | 개인 프로젝트 · AWS Lambda 연동, 외부 API 응답 형식 정규화, 로딩·중복 요청·실패 상태 처리 |
 | [Clicker](https://github.com/LibrumLego/Clicker) | 개인 프로젝트 · Android 상태 관리, 사용자 설정 저장, AdMob 연동 |
 
