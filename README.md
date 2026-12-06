@@ -4,11 +4,11 @@
   <h2>화면 뒤의 상태까지 챙겨, 끝까지 동작하는 서비스를 만듭니다.</h2>
   <p>Next.js·React·TypeScript·Supabase·OpenAI로 웹 서비스와 AI 활용 도구를 설계·구현·검증하는 신입 웹·AI 풀스택 개발자 <b>국지민</b>입니다.</p>
   <p>
+    <a href="https://github.com/LibrumLego/zeta-setting-check"><b>제타 설정 반영 점검기</b></a> ·
     <a href="https://tubetopost.vercel.app/demo"><b>TubeToPost Demo</b></a> ·
     <a href="https://emoticonphoto.com/"><b>이모티콘 사진관</b></a> ·
     <a href="https://github.com/LibrumLego/LibrumLego/tree/main/projects/corevia"><b>Corevia W07</b></a> ·
-    <a href="https://wongok-borderless.vercel.app"><b>원곡 보더리스 Live</b></a> ·
-    <a href="https://chip-crown-ae1.notion.site/Frontend-Web-Portfolio-3eb694a29402815999c4f28e405c4e58"><b>Notion 포트폴리오</b></a>
+    <a href="https://wongok-borderless.vercel.app"><b>원곡 보더리스 Live</b></a>
   </p>
   <kbd>삼일PwC AX인재전쟁 상위 5%</kbd>&nbsp;
   <kbd>앱인토스 출시: 일단보류</kbd>&nbsp;
@@ -16,6 +16,19 @@
 </div>
 
 ---
+
+## 제타 설정 반영 점검기 · zeta 대화 설정 대조 크롬 확장
+
+**개인 · Chrome MV3 사이드 패널 · 177개 테스트 통과** — JavaScript · Chrome Extension(MV3 · Side Panel) · Node Test
+
+AI 채팅(zeta) 플레이 중 정해 둔 호칭·관계·등장 금지 설정을 AI 대사가 어겼는지, 근거 구절과 설정 원문을 나란히 보여 주는 크롬 확장입니다.
+
+- 폼·칩과 텍스트 편집기를 동기화해 호칭·관계·등장 금지·별칭 규칙을 관리하고, `지금 선택한 대화 가져오기`와 `Alt+Shift+Z`로 iframe 줄바꿈과 화자 이름 줄을 그대로 수집
+- 모순 의심·판단 보류·충돌 없음 3단계 판정, 바로잡기 문구 복사, 반복 표현 감지, 2회 이상·‘대화 속 약속’ 호칭 추천을 외부 서버 전송 없이 로컬에서 처리
+- 실제 zeta 방 AI 대사 36개 표본에서 호칭 이탈 1건 검출·오탐 0건, 초기 보류 28건→0건으로 개선
+- DOM 없이 동작하는 순수 판정 엔진과 `node --test` 177개 자동 테스트로 회귀 검증
+
+[Code](https://github.com/LibrumLego/zeta-setting-check)
 
 ## TubeToPost · YouTube 자막 기반 한국어 블로그 초안 웹 서비스
 
