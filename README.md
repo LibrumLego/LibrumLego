@@ -5,6 +5,7 @@
   <p>Next.js·React·TypeScript·Supabase·OpenAI로 웹 서비스와 AI 활용 도구를 설계·구현·검증하는 신입 웹·AI 풀스택 개발자 <b>국지민</b>입니다.</p>
   <p>
     <a href="https://github.com/LibrumLego/zeta-setting-check"><b>제타 설정 반영 점검기</b></a> ·
+    <a href="https://github.com/LibrumLego/applyguard-agent-portfolio"><b>ApplyGuard</b></a> ·
     <a href="https://tubetopost.vercel.app/demo"><b>TubeToPost Demo</b></a> ·
     <a href="https://emoticonphoto.com/"><b>이모티콘 사진관</b></a> ·
     <a href="https://github.com/LibrumLego/LibrumLego/tree/main/projects/corevia"><b>Corevia W07</b></a> ·
@@ -29,6 +30,23 @@ AI 채팅(zeta) 플레이 중 정해 둔 호칭·관계·등장 금지 설정을
 - DOM 없이 동작하는 순수 판정 엔진과 `node --test` 177개 자동 테스트로 회귀 검증
 
 [Code](https://github.com/LibrumLego/zeta-setting-check)
+
+## ApplyGuard · 신입 개발자용 지원 준비 AI 에이전트
+
+<img src="assets/applyguard-today.jpg" width="320" align="right" alt="공고 7건 중 볼 2건만 위로 올린 ApplyGuard 화면">
+
+**개인 · 2026 LangChain Personal Agent Hackathon 출품작 · 47개 테스트 통과** — Python · LangChain Deep Agents · LangGraph · OpenAI · Streamlit
+
+새 채용 공고를 대신 걸러 보고, 사실만 담은 자기소개 초안을 준비한 뒤, 기록을 바꾸기 직전에 멈춰 승인을 받는 AI 에이전트입니다.
+
+- 공고 판단과 초안 검사는 항상 같은 결과를 내는 규칙 도구가, 도구 호출 순서와 설명은 LLM이 맡도록 역할을 분리
+- 상태를 바꾸는 도구 2종에만 `interrupt_on` 승인을 걸고, 서브에이전트에는 읽기 도구만 제공
+- 프로필에 없는 경력·수상·자격증은 기본으로 차단하고, 막을 문장 100개와 통과할 문장 105개로 회귀 검증
+- 직접 만든 상황 10종을 실제 모델로 3회씩 실행해 30회 모두 기대대로 동작, 승인 없이 바뀐 데이터 0회
+
+[Code](https://github.com/LibrumLego/applyguard-agent-portfolio)
+
+<br clear="right">
 
 ## TubeToPost · YouTube 자막 기반 한국어 블로그 초안 웹 서비스
 
@@ -115,7 +133,7 @@ YouTube 자막을 검수·편집 가능한 한국어 블로그 초안으로 바�
 ## Stack
 
 **Frontend** React · TypeScript · Next.js · JavaScript · Zustand · Tailwind CSS<br>
-**Backend & AI** Supabase (PostgreSQL · Auth · Edge Functions) · OpenAI API · REST API · Vercel Serverless · AWS Lambda<br>
+**Backend & AI** Supabase (PostgreSQL · Auth · Edge Functions) · OpenAI API · Python · LangChain Deep Agents · REST API · Vercel Serverless · AWS Lambda<br>
 **Workflow** Git · GitHub Actions · Vercel · Cloudflare Pages<br>
 **Also** Kotlin · Jetpack Compose · Room · Apps in Toss SDK
 
